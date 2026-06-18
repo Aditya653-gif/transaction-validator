@@ -1,0 +1,9 @@
+Order_ID,Product,Amount,Phone,Country,Date,Payment_Mode
+101,Laptop,50000,9876543210,India,18-06-2026,UPI
+102,Mouse,500,12345678,Singapore,18-06-2026,Card
+103,Keyboard,1000,1234,India,18-06-2026,Cash
+104,Monitor,10000,87654321,Singapore,18-06-2026,NetBanking
+105,Headset,2500,9876543210,India,32-06-2026,UPI
+106,SSD,4500,9876543210,India,18-06-2026,Crypto
+107,RAM,3500,,India,18-06-2026,UPI
+108,Speaker,-500,9876543210,India,18-06-2026,UPI
